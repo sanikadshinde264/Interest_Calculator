@@ -171,7 +171,7 @@ The calculator UI loads directly — no separate frontend setup needed.
 ---
 
 ## ☁️ Live Deployment
-🔗 **[interestcalculator-production-05d8.up.railway.app](https://interestcalculator-production-05d8.up.railway.app/)** — deployed on [Railway](https://railway.app/)
+🔗 **[Interest Calculator](https://interestcalculator-production-05d8.up.railway.app/)** — deployed on [Railway](https://railway.app/)
 
 Railway builds the Spring Boot app (via Maven/the included `pom.xml`) and runs it alongside a provisioned MySQL instance, with the datasource credentials supplied through Railway environment variables (overriding the local `application.properties` defaults).
 
