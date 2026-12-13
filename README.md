@@ -155,7 +155,7 @@ Then open [http://localhost:8080](http://localhost:8080) in your browser.
 
 **Sanika Shinde**
 
-- 📧 **Email:** [sanikadshinde264@gmail.com](mailto:sanikadeepakshinde@gmail.com)
+- 📧 **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://www.linkedin.com/in/sanikadshinde264)
 - 🐙 **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
 
