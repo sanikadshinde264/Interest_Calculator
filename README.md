@@ -151,11 +151,11 @@ Then open [http://localhost:8080](http://localhost:8080) in your browser.
 - Add interest growth charts
 - Add dark mode
 
-## 👤 Author
+## 👩‍💻 Author
 
 **Sanika Shinde**
 
-- 📧 **Email:** [sanikadeepakshinde@gmail.com](mailto:sanikadeepakshinde@gmail.com)
+- 📧 **Email:** [sanikadshinde264@gmail.com](mailto:sanikadeepakshinde@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/sanikadshinde264](https://www.linkedin.com/in/sanikadshinde264)
 - 🐙 **GitHub:** [github.com/sanikadshinde264](https://github.com/sanikadshinde264)
 
