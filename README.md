@@ -188,4 +188,4 @@ Railway builds the Spring Boot app (via Maven/the included `pom.xml`) and runs i
 
 ## 👤 Author & Contact
 **Sanika Shinde** <br>
-📧 [sanikadshinde264@gmail.com] | 🔗 [www.linkedin.com/in/sanikadshinde264] 
+📧 [sanikadeepakshinde@gmail.com] | 🔗 [www.linkedin.com/in/sanikadshinde264] 
